@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en locked">
+<head>
+  <meta charset="utf-8">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Jennifer &amp; Ryan · 27 March 2027</title>
+  <meta name="description" content="Jennifer and Ryan, Saturday 27 March 2027, at Ayana Resort Bali. Ceremony at 5 o'clock in the afternoon.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500&family=Outfit:wght@400&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      var lang = "en";
+      try {
+        var q = new URLSearchParams(location.search).get("lang");
+        var saved = localStorage.getItem("rj-lang");
+        if (q === "zh" || q === "en") lang = q;
+        else if (saved === "zh") lang = "zh";
+      } catch (e) {}
+      var root = document.documentElement;
+      root.classList.remove("lang-en", "lang-zh");
+      root.classList.add(lang === "zh" ? "lang-zh" : "lang-en");
+      root.lang = lang === "zh" ? "zh-Hant" : "en";
+    })();
+  </script>
+</head>
+<body>
+  <div class="lang">
+    <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+    <span class="lang-dot" aria-hidden="true"></span>
+    <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-Hant">繁</button>
+  </div>
+
+  <div class="gate" id="gate">
+    <img class="mark gate-mark" src="media/monogram.png" width="580" height="252" alt="">
+    <p class="gate-title"><span class="en">Jennifer &amp; Ryan</span><span class="zh">Jennifer 與 Ryan</span></p>
+    <form id="gate-form" autocomplete="off">
+      <label class="gate-label" for="gate-password"><span class="en">Password</span><span class="zh">密碼</span></label>
+      <input id="gate-password" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button type="submit"><span class="en">Enter</span><span class="zh">進入</span></button>
+      <p class="gate-error" id="gate-error" hidden><span class="en">That password isn't right.</span><span class="zh">密碼不正確。</span></p>
+    </form>
+  </div>
+
+  <div class="site" id="site">
+  <nav class="tabs" aria-label="Wedding">
+    <a href="#home" data-tab="home" aria-current="page"><span class="en">Home</span><span class="zh">首頁</span></a>
+    <a href="#schedule" data-tab="schedule"><span class="en">Schedule</span><span class="zh">流程</span></a>
+    <a href="#photos" data-tab="photos"><span class="en">Photos</span><span class="zh">相片</span></a>
+    <a href="#seating" data-tab="seating"><span class="en">Seating</span><span class="zh">座位</span></a>
+    <a href="#attire" data-tab="attire"><span class="en">Attire</span><span class="zh">服裝</span></a>
+  </nav>
+
+  <main class="page">
+    <section class="panel" data-panel="home">
+      <header class="intro">
+        <img class="mark" src="media/monogram.png" width="580" height="252" alt="">
+        <h1>
+          <span class="en">Jennifer <em>&amp;</em> Ryan</span>
+          <span class="zh">Jennifer 與 Ryan</span>
+        </h1>
+        <div class="when">
+          <p class="meta en">Saturday 27 March 2027</p>
+          <p class="meta zh">2027年3月27日　星期六</p>
+          <p class="meta place">Ayana Resort Bali</p>
+        </div>
+      </header>
+
+      <figure class="hero">
+        <img
+          src="media/hug.jpg"
+          width="318"
+          height="390"
+          alt="Jennifer and Ryan"
+          data-alt-en="Jennifer and Ryan"
+          data-alt-zh="Jennifer 與 Ryan"
+        >
+      </figure>
+
+      <p class="close en">3:30 PM Reception</p>
+      <p class="close zh">下午三時三十分 接待</p>
+      <p class="close en">5 PM Ceremony</p>
+      <p class="close zh">下午五時 婚禮儀式</p>
+    </section>
+
+    <section class="panel" data-panel="schedule" hidden>
+      <h1 class="section-title schedule-title">
+        <span class="en">Schedule</span>
+        <span class="zh">流程</span>
+      </h1>
+      <p class="kicker day-label en">Friday 26 March 2027</p>
+      <p class="kicker day-label zh">2027年3月26日　星期五</p>
+      <ol class="times">
+        <li>
+          <p class="what en">Welcome dinner</p>
+          <p class="what zh">歡迎晚宴</p>
+        </li>
+      </ol>
+      <p class="kicker day-label second-day en">Saturday 27 March 2027</p>
+      <p class="kicker day-label second-day zh">2027年3月27日　星期六</p>
+      <ol class="times">
+        <li>
+          <p class="time en">3:30 pm</p>
+          <p class="time zh">下午三時三十分</p>
+          <p class="what en">Guests arrive</p>
+          <p class="what zh">賓客到達</p>
+        </li>
+        <li>
+          <p class="time en">5:00 pm</p>
+          <p class="time zh">下午五時</p>
+          <p class="what en">Ceremony</p>
+          <p class="what zh">婚禮儀式</p>
+        </li>
+        <li>
+          <p class="time en">7:00 pm</p>
+          <p class="time zh">晚上七時</p>
+          <p class="what en">Dinner</p>
+          <p class="what zh">晚宴</p>
+        </li>
+      </ol>
+      <p class="place-line">Ayana Resort Bali</p>
+    </section>
+
+    <section class="panel quiet-page" data-panel="photos" hidden>
+      <h1 class="section-title">
+        <span class="en">Photos</span>
+        <span class="zh">相片</span>
+      </h1>
+      <img
+        src="media/hug.jpg"
+        width="318"
+        height="390"
+        alt="Jennifer and Ryan"
+        data-alt-en="Jennifer and Ryan"
+        data-alt-zh="Jennifer 與 Ryan"
+      >
+      <img
+        src="media/lawn.jpg"
+        width="318"
+        height="477"
+        alt="Jennifer and Ryan"
+        data-alt-en="Jennifer and Ryan"
+        data-alt-zh="Jennifer 與 Ryan"
+      >
+      <img
+        src="media/profile.jpg"
+        width="318"
+        height="478"
+        alt="Jennifer and Ryan"
+        data-alt-en="Jennifer and Ryan"
+        data-alt-zh="Jennifer 與 Ryan"
+      >
+      <p class="credit en">Thailand, 24 November 2026</p>
+      <p class="credit zh">泰國，2026年11月24日</p>
+    </section>
+
+    <section class="panel" data-panel="seating" hidden>
+      <p class="kicker">Jennifer &amp; Ryan</p>
+      <h1 class="section-title">
+        <span class="en">Seating</span>
+        <span class="zh">座位</span>
+      </h1>
+      <p class="kicker subkicker en">12 tables · 10 seats</p>
+      <p class="kicker subkicker zh">12 桌 · 每桌 10 位</p>
+      <div class="stage">
+        <span class="en">Jennifer &amp; Ryan</span>
+        <span class="zh">Jennifer 與 Ryan</span>
+      </div>
+      <div class="seat-grid" id="seat-grid"></div>
+    </section>
+
+    <section class="panel" data-panel="attire" hidden>
+      <h1 class="section-title">
+        <span class="en">Dress code</span>
+        <span class="zh">服裝</span>
+      </h1>
+
+      <div class="attire-block">
+        <img class="attire-art" src="media/attire-26.jpg" width="298" height="434" alt="Poolside resort attire" data-alt-en="Poolside resort attire" data-alt-zh="泳池度假風格">
+        <p class="kicker day-label en">Friday 26 March 2027</p>
+        <p class="kicker day-label zh">2027年3月26日　星期五</p>
+        <p class="what en">Welcome party: poolside resort attire</p>
+        <p class="what zh">歡迎派對：泳池度假風格</p>
+        <p class="attire-note en">We want you to feel relaxed and casual.</p>
+        <p class="attire-note zh">希望大家輕鬆隨意。</p>
+        <div class="swatches" aria-hidden="true">
+          <span style="background:#865f40"></span>
+          <span style="background:#c5aa8f"></span>
+          <span style="background:#e7e4d5"></span>
+        </div>
+      </div>
+
+      <div class="attire-block">
+        <img class="attire-art" src="media/attire-27.jpg" width="292" height="391" alt="Semi-formal attire" data-alt-en="Semi-formal attire" data-alt-zh="半正式服裝">
+        <p class="kicker day-label en">Saturday 27 March 2027</p>
+        <p class="kicker day-label zh">2027年3月27日　星期六</p>
+        <p class="what en">Wedding day: semi-formal attire</p>
+        <p class="what zh">婚禮當天：半正式服裝</p>
+        <p class="attire-note en">We want you to look elegant and feel comfortable.</p>
+        <p class="attire-note zh">希望大家優雅而舒適。</p>
+        <p class="attire-note en">Please avoid pure white. No shorts or flip-flops.</p>
+        <p class="attire-note zh">請避免純白色。請勿穿短褲或拖鞋。</p>
+        <div class="swatches" aria-hidden="true">
+          <span style="background:#d16660"></span>
+          <span style="background:#d7976b"></span>
+          <span style="background:#ddd278"></span>
+          <span style="background:#95a696"></span>
+          <span style="background:#8694b7"></span>
+          <span style="background:#b78fcb"></span>
+          <span style="background:#e5b6bc"></span>
+          <span style="background:#87796e"></span>
+          <span style="background:#e8e5d6"></span>
+          <span style="background:#cdbda4"></span>
+          <span style="background:#aaa176"></span>
+          <span style="background:#888a7c"></span>
+          <span style="background:#6a8095"></span>
+          <span style="background:#857e76"></span>
+          <span style="background:#838989"></span>
+          <span style="background:#444b53"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="site.js"></script>
+  </div>
+</body>
+</html>
